@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-06-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "BAD AUDIO KILLS VIEWS",
+      "subtitle": "UPGRADE VOICEOVERS FAST",
+      "text": "Viewers forgive average visuals, but they swipe away from robotic audio in three seconds. Here is the clean voiceover workflow without buying a mic."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - SCRIPT TO VOICE",
+      "subtitle": "MURF.AI STUDIO VOICES",
+      "text": "Paste your script into Murf AI, pick a natural creator voice, tweak emphasis and pacing, and export crisp studio audio in under two minutes."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - HIGHER RETENTION",
+      "subtitle": "NO STUDIO NEEDED",
+      "text": "Pair clean audio with fast captions and your watch time jumps immediately. Grab Murf AI and our free workflow guide at the pinned link.",
+      "cta_card": {
+        "heading": "TRY MURF.AI STUDIO",
+        "lines": ["Natural Creator Voices", "No Expensive Mic Needed", "Fast Export for Shorts"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
