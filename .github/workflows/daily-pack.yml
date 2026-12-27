@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       day_number:
-        description: "Day number from the 30-day queue (1-30, blank = auto)"
+        description: "Day number from the 30-day queue (1-30, blank = today's date)"
         required: false
         default: ""
 
@@ -28,6 +28,10 @@ jobs:
         env:
           DAY_NUMBER: ${{ github.event.inputs.day_number }}
         run: node scripts/generate_daily_pack.js
+      - name: Send pack to Google Drive and Gmail (via Zapier)
+        env:
+          ZAPIER_HOOK_URL: ${{ secrets.ZAPIER_DAILY_PACK_HOOK }}
+        run: node scripts/send_daily_pack.js
       - name: Upload downloadable content pack
         uses: actions/upload-artifact@v4
         with:
