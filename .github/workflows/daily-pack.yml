@@ -1,0 +1,36 @@
+name: Daily StackPilot AI Content Pack
+
+on:
+  schedule:
+    # 08:00 AM IST = 02:30 UTC daily
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      day_number:
+        description: "Day number from the 30-day queue (1-30, blank = auto)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Generate daily episode pack
+        env:
+          DAY_NUMBER: ${{ github.event.inputs.day_number }}
+        run: node scripts/generate_daily_pack.js
+      - name: Upload downloadable content pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: stackpilot-daily-pack
+          path: daily_output/
+          retention-days: 30
