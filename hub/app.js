@@ -92,6 +92,42 @@ function renderTools() {
   `).join("");
 }
 
+function renderServices() {
+  const sGrid = document.getElementById("services-grid");
+  const ctaBtn = document.getElementById("service-contact-btn");
+  const services = state.data.services || [];
+  if (!sGrid || !services.length) return;
+
+  sGrid.innerHTML = services.map((s) => `
+    <article class="tool-card">
+      <div>
+        <div class="card-top">
+          <span class="cat-tag">AI Setup Service</span>
+          <span class="badge">${escapeHtml(s.tag)}</span>
+        </div>
+        <h3>${escapeHtml(s.title)}</h3>
+        <div class="service-price">${escapeHtml(s.price)}</div>
+        <p class="desc">${escapeHtml(s.summary)}</p>
+      </div>
+    </article>
+  `).join("");
+
+  const wa = (state.data.brand.whatsappNumber || "").replace(/\D/g, "");
+  const email = (state.data.brand.contactEmail || "").trim();
+  if (wa) {
+    ctaBtn.href = `https://wa.me/${wa}?text=${encodeURIComponent("Hi! I'd like a free 2-min demo of an AI automation setup.")}`;
+    ctaBtn.target = "_blank";
+    ctaBtn.rel = "noopener noreferrer";
+    ctaBtn.textContent = "Book Free Demo on WhatsApp →";
+  } else if (email && !email.includes("YOUR-EMAIL")) {
+    ctaBtn.href = `mailto:${email}?subject=${encodeURIComponent("Free 2-Min AI Automation Demo")}`;
+    ctaBtn.textContent = "Request Free Demo via Email →";
+  } else {
+    ctaBtn.href = "#tools";
+    ctaBtn.textContent = "Free Prompt Pack & Tools ↑";
+  }
+}
+
 function renderPrompts() {
   els.promptsList.innerHTML = state.data.promptPack.map((item, idx) => `
     <div class="prompt-item">
@@ -138,6 +174,7 @@ async function init() {
 
     renderTabs();
     renderTools();
+    renderServices();
     renderPrompts();
   } catch (err) {
     els.grid.innerHTML = `<p class="empty-state">Could not load tool catalog. Serve this folder locally (e.g. <code>npx serve</code> or GitHub Pages).</p>`;
