@@ -84,8 +84,8 @@ function renderTools() {
         <div class="best-for"><strong>Best for:</strong> ${escapeHtml(tool.bestFor)}</div>
       </div>
       <div class="card-footer">
-        <a class="btn btn-primary" href="${escapeHtml(tool.url)}" target="_blank" rel="noopener noreferrer sponsored">
-          Try ${escapeHtml(tool.name)} &rarr;
+        <a class="btn btn-primary" href="${escapeHtml(tool.url)}" target="_blank" rel="noopener noreferrer">
+          Visit ${escapeHtml(tool.name)} &rarr;
         </a>
       </div>
     </article>
@@ -115,17 +115,31 @@ function renderServices() {
   const wa = (state.data.brand.whatsappNumber || "").replace(/\D/g, "");
   const email = (state.data.brand.contactEmail || "").trim();
   if (wa) {
-    ctaBtn.href = `https://wa.me/${wa}?text=${encodeURIComponent("Hi! I'd like a free 2-min demo of an AI automation setup.")}`;
+    ctaBtn.href = `https://wa.me/${wa}?text=${encodeURIComponent("Hi! I'd like a free 2-min demo of a StackPilot AI setup.")}`;
     ctaBtn.target = "_blank";
     ctaBtn.rel = "noopener noreferrer";
     ctaBtn.textContent = "Book Free Demo on WhatsApp →";
   } else if (email && !email.includes("YOUR-EMAIL")) {
-    ctaBtn.href = `mailto:${email}?subject=${encodeURIComponent("Free 2-Min AI Automation Demo")}`;
+    ctaBtn.href = `mailto:${email}?subject=${encodeURIComponent("Free 2-Min AI Workflow Demo")}`;
     ctaBtn.textContent = "Request Free Demo via Email →";
   } else {
-    ctaBtn.href = "#tools";
-    ctaBtn.textContent = "Free Prompt Pack & Tools ↑";
+    ctaBtn.href = "guide.html";
+    ctaBtn.textContent = "Open Free Starter Guide →";
   }
+}
+
+function renderFaq() {
+  const fGrid = document.getElementById("faq-grid");
+  const faq = state.data.faq || [];
+  if (!fGrid || !faq.length) return;
+  fGrid.innerHTML = faq.map((item) => `
+    <article class="tool-card">
+      <div>
+        <h3 style="font-size:1.05rem;color:var(--cyan);margin-bottom:8px;">${escapeHtml(item.q)}</h3>
+        <p class="desc" style="margin-bottom:0;">${escapeHtml(item.a)}</p>
+      </div>
+    </article>
+  `).join("");
 }
 
 function renderPrompts() {
@@ -169,15 +183,27 @@ async function init() {
     els.brandName.textContent = state.data.brand.name;
     els.footerBrand.textContent = state.data.brand.name;
     els.brandTagline.textContent = state.data.brand.tagline;
-    els.youtubeLink.href = state.data.brand.youtubeUrl;
     els.disclosure.textContent = state.data.brand.disclosure;
+
+    const yt = (state.data.brand.youtubeUrl || "").trim();
+    if (yt && !yt.includes("YOUR-HANDLE")) {
+      els.youtubeLink.href = yt;
+      els.youtubeLink.target = "_blank";
+      els.youtubeLink.rel = "noopener noreferrer";
+      els.youtubeLink.textContent = "Watch on YouTube";
+    } else {
+      els.youtubeLink.href = "guide.html";
+      els.youtubeLink.removeAttribute("target");
+      els.youtubeLink.textContent = "Get Starter Guide";
+    }
 
     renderTabs();
     renderTools();
     renderServices();
+    renderFaq();
     renderPrompts();
   } catch (err) {
-    els.grid.innerHTML = `<p class="empty-state">Could not load tool catalog. Serve this folder locally (e.g. <code>npx serve</code> or GitHub Pages).</p>`;
+    els.grid.innerHTML = `<p class="empty-state">Could not load tool catalog. Serve this folder locally or open via GitHub Pages.</p>`;
     console.error(err);
   }
 }
@@ -187,10 +213,8 @@ els.search.addEventListener("input", (e) => {
   renderTools();
 });
 
-["open-prompts-btn", "hero-prompts-btn", "episode-prompts-btn"].forEach((id) => {
-  const b = document.getElementById(id);
-  if (b) b.addEventListener("click", openModal);
-});
+const openPromptsBtn = document.getElementById("open-prompts-btn");
+if (openPromptsBtn) openPromptsBtn.addEventListener("click", openModal);
 
 els.closeModal.addEventListener("click", closeModal);
 els.modalBackdrop.addEventListener("click", closeModal);
