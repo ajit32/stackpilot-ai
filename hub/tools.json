@@ -80,21 +80,21 @@
   "services": [
     {
       "title": "Automated Shorts & Reels Engine",
-      "price": "₹9,999+",
-      "tag": "Fastest Launch",
-      "summary": "Custom vertical 9:16 video pipeline with scripts, neural voiceover, synced captions, thumbnails & reusable templates."
+      "price": "$299/mo • ₹9,999+",
+      "tag": "Worldwide • Fast Launch",
+      "summary": "Custom vertical 9:16 video pipeline with scripts, neural voiceover, synced captions, thumbnails & reusable templates for global creators and brands."
     },
     {
       "title": "Live Landing Page & Link Hub",
-      "price": "₹7,999+",
+      "price": "$199 • ₹7,999+",
       "tag": "Zero Hosting Cost",
-      "summary": "Clean, mobile-ready resource hub or business landing page deployed with WhatsApp/email CTA and fast load times."
+      "summary": "Clean, mobile-ready resource hub or business landing page deployed globally with WhatsApp/email CTA and fast load times."
     },
     {
       "title": "AI Workflow & Competitor Brief Setup",
-      "price": "₹14,999+",
+      "price": "$499 • ₹14,999+",
       "tag": "Done-For-You",
-      "summary": "Tailored content scoring, daily research packs, prompt playbooks & a simple control dashboard for your team."
+      "summary": "Tailored content scoring, daily research packs, prompt playbooks & a simple control dashboard built for teams worldwide."
     }
   ],
   "promptPack": [
