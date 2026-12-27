@@ -1,0 +1,164 @@
+const state = {
+  data: null,
+  category: "All",
+  query: ""
+};
+
+const els = {
+  brandName: document.getElementById("brand-name"),
+  footerBrand: document.getElementById("footer-brand"),
+  brandTagline: document.getElementById("brand-tagline"),
+  youtubeLink: document.getElementById("youtube-link"),
+  disclosure: document.getElementById("affiliate-disclosure"),
+  tabs: document.getElementById("category-tabs"),
+  search: document.getElementById("search-input"),
+  grid: document.getElementById("tools-grid"),
+  empty: document.getElementById("empty-state"),
+  year: document.getElementById("year"),
+  modal: document.getElementById("prompts-modal"),
+  modalBackdrop: document.getElementById("modal-backdrop"),
+  closeModal: document.getElementById("close-modal-btn"),
+  promptsList: document.getElementById("prompts-list"),
+  toast: document.getElementById("toast")
+};
+
+els.year.textContent = new Date().getFullYear();
+
+function showToast(msg) {
+  els.toast.textContent = msg;
+  els.toast.classList.remove("hidden");
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => els.toast.classList.add("hidden"), 2200);
+}
+
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, (m) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[m]));
+}
+
+function renderTabs() {
+  els.tabs.innerHTML = state.data.categories.map((cat) => {
+    const active = cat === state.category ? "active" : "";
+    return `<button class="tab-btn ${active}" role="tab" aria-selected="${cat === state.category}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`;
+  }).join("");
+
+  els.tabs.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.category = btn.dataset.cat;
+      renderTabs();
+      renderTools();
+    });
+  });
+}
+
+function renderTools() {
+  const q = state.query.trim().toLowerCase();
+  const filtered = state.data.tools.filter((tool) => {
+    const matchCat = state.category === "All" || tool.category === state.category;
+    const hay = `${tool.name} ${tool.category} ${tool.summary} ${tool.bestFor}`.toLowerCase();
+    const matchQuery = !q || hay.includes(q);
+    return matchCat && matchQuery;
+  });
+
+  if (!filtered.length) {
+    els.grid.innerHTML = "";
+    els.empty.classList.remove("hidden");
+    return;
+  }
+
+  els.empty.classList.add("hidden");
+  els.grid.innerHTML = filtered.map((tool) => `
+    <article class="tool-card" id="${escapeHtml(tool.id)}">
+      <div>
+        <div class="card-top">
+          <span class="cat-tag">${escapeHtml(tool.category)}</span>
+          <span class="badge">${escapeHtml(tool.badge)}</span>
+        </div>
+        <h3>${escapeHtml(tool.name)}</h3>
+        <p class="desc">${escapeHtml(tool.summary)}</p>
+        <div class="best-for"><strong>Best for:</strong> ${escapeHtml(tool.bestFor)}</div>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-primary" href="${escapeHtml(tool.url)}" target="_blank" rel="noopener noreferrer sponsored">
+          Try ${escapeHtml(tool.name)} &rarr;
+        </a>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderPrompts() {
+  els.promptsList.innerHTML = state.data.promptPack.map((item, idx) => `
+    <div class="prompt-item">
+      <div class="prompt-item-head">
+        <h4>${escapeHtml(item.title)}</h4>
+        <button class="btn btn-secondary" data-copy-idx="${idx}" style="padding:6px 12px;font-size:0.8rem;">Copy</button>
+      </div>
+      <p>${escapeHtml(item.prompt)}</p>
+    </div>
+  `).join("");
+
+  els.promptsList.querySelectorAll("[data-copy-idx]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const text = state.data.promptPack[Number(btn.dataset.copyIdx)].prompt;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("Prompt copied!");
+      } catch {
+        showToast("Select & copy manually.");
+      }
+    });
+  });
+}
+
+function openModal() {
+  els.modal.classList.remove("hidden");
+}
+
+function closeModal() {
+  els.modal.classList.add("hidden");
+}
+
+async function init() {
+  try {
+    const res = await fetch("tools.json");
+    if (!res.ok) throw new Error("Failed to load tools.json");
+    state.data = await res.json();
+
+    els.brandName.textContent = state.data.brand.name;
+    els.footerBrand.textContent = state.data.brand.name;
+    els.brandTagline.textContent = state.data.brand.tagline;
+    els.youtubeLink.href = state.data.brand.youtubeUrl;
+    els.disclosure.textContent = state.data.brand.disclosure;
+
+    renderTabs();
+    renderTools();
+    renderPrompts();
+  } catch (err) {
+    els.grid.innerHTML = `<p class="empty-state">Could not load tool catalog. Serve this folder locally (e.g. <code>npx serve</code> or GitHub Pages).</p>`;
+    console.error(err);
+  }
+}
+
+els.search.addEventListener("input", (e) => {
+  state.query = e.target.value;
+  renderTools();
+});
+
+["open-prompts-btn", "hero-prompts-btn", "episode-prompts-btn"].forEach((id) => {
+  const b = document.getElementById(id);
+  if (b) b.addEventListener("click", openModal);
+});
+
+els.closeModal.addEventListener("click", closeModal);
+els.modalBackdrop.addEventListener("click", closeModal);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeModal();
+});
+
+init();
