@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-05-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "SELLING ONLINE?",
+      "subtitle": "SKIP EXPENSIVE SHOOTS",
+      "text": "Small online sellers waste thousands paying for product photoshoots. Today one phone photo is enough to build studio-grade listings."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - UPLOAD 1 PHOTO",
+      "subtitle": "SHOOTENGINEAI",
+      "text": "Snap your product on a plain table, drop it into ShootEngineAI, and generate clean lighting and e-commerce backgrounds in under sixty seconds."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - LIST & CONVERT",
+      "subtitle": "AMAZON, FLIPKART & MEESHO",
+      "text": "Upload crisp images that actually stand out on crowded search pages. Grab ShootEngineAI and our free starter guide at the pinned link.",
+      "cta_card": {
+        "heading": "TRY SHOOTENGINEAI",
+        "lines": ["Phone Shot to Studio", "Clean Product Angles", "India Seller Friendly"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
