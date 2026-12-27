@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-04-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "JOB SEARCH TAKING HOURS?",
+      "subtitle": "STOP APPLYING MANUALLY",
+      "text": "Sending job applications one by one is the slowest way to get hired in 2026. Most people waste over ten hours every week on repeat forms."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - FILTER & MATCH",
+      "subtitle": "LOOPCV AUTOMATION",
+      "text": "Upload your resume once, pick your exact roles and locations, and LoopCV scans matching openings and sends tailored outreach automatically."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - TRACK REPLIES",
+      "subtitle": "INTERVIEWS, NOT FORMS",
+      "text": "Spend your energy preparing for real interviews instead of copy-pasting cover letters. Grab LoopCV and our free cold email prompt at the pinned link.",
+      "cta_card": {
+        "heading": "AUTOMATE WITH LOOPCV",
+        "lines": ["Match Roles Automatically", "Tailored Cold Outreach", "Track Every Reply"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
