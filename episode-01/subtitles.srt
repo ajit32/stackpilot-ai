@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:01,983
+Most people waste over five hours
+
+2
+00:00:01,983 --> 00:00:04,326
+every week doing three repetitive tasks
+
+3
+00:00:04,326 --> 00:00:06,249
+manually. Here are three free AI
+
+4
+00:00:06,249 --> 00:00:07,992
+workflows that fix them fast.
+
+5
+00:00:08,342 --> 00:00:10,986
+First, smart scheduling. Tools like Reclaim
+
+6
+00:00:10,986 --> 00:00:13,445
+AI automatically protect your focus time
+
+7
+00:00:13,445 --> 00:00:15,904
+and rearrange your week around meetings,
+
+8
+00:00:15,904 --> 00:00:17,318
+so nothing gets buried.
+
+9
+00:00:17,668 --> 00:00:20,444
+Second, video repurposing. Instead of editing
+
+10
+00:00:20,444 --> 00:00:22,233
+clips for hours, AI turns one
+
+11
+00:00:22,233 --> 00:00:25,256
+recording into ready-to-post vertical shorts with
+
+12
+00:00:25,256 --> 00:00:26,860
+clean captions in minutes.
+
+13
+00:00:27,210 --> 00:00:30,037
+Third, automated job applications. LoopCV finds
+
+14
+00:00:30,037 --> 00:00:32,563
+matching roles and sends tailored outreach
+
+15
+00:00:32,563 --> 00:00:34,368
+while you sleep. Grab the free
+
+16
+00:00:34,368 --> 00:00:36,112
+tool stack and prompts in the
+
+17
+00:00:36,112 --> 00:00:36,834
+pinned link.
