@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-07-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "WRITING SLOWING YOU DOWN?",
+      "subtitle": "5X FASTER CLIENT COPY",
+      "text": "If client emails, proposals, and social posts take all afternoon, stop starting from a blank page every single day."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - BRAND VOICE WORKSPACE",
+      "subtitle": "JASPER AI WORKFLOW",
+      "text": "Set your tone once inside Jasper, feed it your offer bullets, and generate sharp, on-brand emails, outlines, and ad copy in seconds."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - EDIT & SHIP",
+      "subtitle": "ALWAYS ADD HUMAN TASTE",
+      "text": "Do a quick thirty-second human polish before sending so every message sounds genuinely yours. Grab Jasper and our prompt pack at the pinned link.",
+      "cta_card": {
+        "heading": "TRY JASPER WORKSPACE",
+        "lines": ["On-Brand Client Copy", "Proposals & Ad Drafts", "12-Prompt Starter Pack"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
