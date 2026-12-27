@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-02-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "CALENDAR WRECKED AGAIN?",
+      "subtitle": "STOP SCHEDULING MANUALLY",
+      "text": "If random meetings keep destroying your focus hours, stop managing your calendar manually every single morning."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - AUTO DEFEND",
+      "subtitle": "RECLAIM.AI FOCUS TIME",
+      "text": "Connect Reclaim AI to your Google Calendar, set your weekly focus target, and it automatically blocks deep work around shifting meetings."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - AUTO RESCHEDULE",
+      "subtitle": "ZERO MANUAL DRAGGING",
+      "text": "Whenever a new call pops up, Reclaim moves low priority tasks instantly so your deadline work stays locked in place.",
+      "cta_card": {
+        "heading": "TRY RECLAIM.AI FREE",
+        "lines": ["Auto Focus Blocks", "Smart Habits & Tasks", "Free Starter Tier"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
