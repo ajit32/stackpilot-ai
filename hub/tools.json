@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "name": "StackPilot AI",
+    "tagline": "Practical AI workflows that save hours every week — zero hype, tested stacks.",
+    "disclosure": "Affiliate Disclosure: Some links on this page are affiliate links. If you sign up through them, we may earn a small commission at zero extra cost to you. (#ad)",
+    "youtubeUrl": "https://youtube.com/@YOUR-HANDLE",
+    "newsletterCta": "Copy Free 3-Workflow Prompt Pack"
+  },
+  "categories": ["All", "Productivity", "Video & Audio", "Career", "Writing", "E-Commerce"],
+  "tools": [
+    {
+      "id": "reclaim",
+      "name": "Reclaim.ai",
+      "category": "Productivity",
+      "badge": "Top Pick • Free Plan",
+      "summary": "Auto-schedules focus time, habits, and tasks around your meetings so your week stops getting hijacked.",
+      "bestFor": "Busy professionals, freelancers & solo builders",
+      "commissionNote": "Affiliate setup: 40% recurring (12 mo) via PartnerStack",
+      "url": "https://reclaim.ai/",
+      "isPlaceholder": true
+    },
+    {
+      "id": "vidsembly",
+      "name": "Vidsembly",
+      "category": "Video & Audio",
+      "badge": "Creator Stack",
+      "summary": "Turns long recordings and scripts into vertical shorts and captioned social clips in minutes.",
+      "bestFor": "Faceless channels, podcasters & marketers",
+      "commissionNote": "Affiliate setup: 30% lifetime recurring (PayPal)",
+      "url": "https://vidsembly.com/",
+      "isPlaceholder": true
+    },
+    {
+      "id": "loopcv",
+      "name": "LoopCV",
+      "category": "Career",
+      "badge": "High Demand",
+      "summary": "Automatically discovers matching jobs and sends customized applications while tracking replies.",
+      "bestFor": "Job seekers, graduates & career switchers",
+      "commissionNote": "Affiliate setup: 25% recurring",
+      "url": "https://www.loopcv.pro/",
+      "isPlaceholder": true
+    },
+    {
+      "id": "murf",
+      "name": "Murf.ai",
+      "category": "Video & Audio",
+      "badge": "Studio Voices",
+      "summary": "Generates natural, clean AI voiceovers for tutorials, explainers, and product demos without studio gear.",
+      "bestFor": "YouTube creators, educators & video editors",
+      "commissionNote": "Affiliate setup: 15% recurring (24 mo)",
+      "url": "https://murf.ai/",
+      "isPlaceholder": true
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "category": "Writing",
+      "badge": "Pro Marketing",
+      "summary": "Brand-consistent AI writing workspace for blog posts, emails, ad copy, and video outlines.",
+      "bestFor": "Freelance writers, agencies & small brands",
+      "commissionNote": "Affiliate setup: 25% recurring (12 mo)",
+      "url": "https://www.jasper.ai/",
+      "isPlaceholder": true
+    },
+    {
+      "id": "shootengine",
+      "name": "ShootEngineAI",
+      "category": "E-Commerce",
+      "badge": "India Friendly",
+      "summary": "Transforms basic phone product photos into studio-grade listing visuals for Amazon, Flipkart & Meesho.",
+      "bestFor": "Online sellers, D2C brands & boutiques",
+      "commissionNote": "Affiliate setup: 15% recurring + 15% tier-2 (no min payout)",
+      "url": "https://shootengineai.com/",
+      "isPlaceholder": true
+    }
+  ],
+  "promptPack": [
+    {
+      "title": "1. Weekly Focus-Block Planner Prompt",
+      "prompt": "Act as my productivity assistant. Here are my top 5 tasks for this week and my fixed meetings: [PASTE LIST]. Organize them into 90-minute focus blocks with realistic breaks, prioritizing the highest-impact task before noon each day."
+    },
+    {
+      "title": "2. 1-Video-to-3-Shorts Hook Extractor",
+      "prompt": "Read this video transcript: [PASTE TRANSCRIPT]. Extract the 3 most surprising, actionable 40-second short video ideas. For each, write: (1) a scroll-stopping first-line hook under 12 words, (2) 3 tight bullet points, and (3) a clear CTA."
+    },
+    {
+      "title": "3. Tailored Job Outreach Email Prompt",
+      "prompt": "Write a concise, human 90-word cold application message for the role of [ROLE] at [COMPANY] based on my background: [3 BULLETS]. Avoid clichés, highlight one concrete result, and end with a polite low-friction question."
+    }
+  ]
+}
