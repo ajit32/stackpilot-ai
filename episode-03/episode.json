@@ -1,0 +1,34 @@
+{
+  "brand": "STACKPILOT AI",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "output": "episode-03-short.mp4",
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "scene1.jpg",
+      "title": "STOP EDITING FOR HOURS",
+      "subtitle": "1 VIDEO TO 3 SHORTS",
+      "text": "Stop spending three hours cutting vertical clips one by one. Here is how creators turn one long video into three Shorts in minutes."
+    },
+    {
+      "id": "scene2",
+      "image": "scene2.jpg",
+      "title": "STEP 1 - AUTO REPURPOSE",
+      "subtitle": "VIDSEMBLY AI WORKFLOW",
+      "text": "Drop your source video into Vidsembly, let AI spot the strongest hooks, crop to vertical nine by sixteen, and sync clean captions automatically."
+    },
+    {
+      "id": "scene3",
+      "image": "scene3.jpg",
+      "title": "STEP 2 - POST EVERYWHERE",
+      "subtitle": "YOUTUBE + REELS READY",
+      "text": "Review each clip for ten seconds, upload to YouTube Shorts and Reels, and grab the free tool stack and prompt pack at the pinned link.",
+      "cta_card": {
+        "heading": "TRY VIDSEMBLY STACK",
+        "lines": ["1 Video to 3 Shorts", "Auto Vertical Crop", "Synced Captions"],
+        "button": "LINK IN PINNED COMMENT"
+      }
+    }
+  ]
+}
