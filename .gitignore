@@ -1,0 +1,10 @@
+# Heavy media & temporary files stay local
+*.mp4
+*.mp3
+*.wav
+_tmp/
+__pycache__/
+.secrets/
+*.log
+node_modules/
+daily_output/
