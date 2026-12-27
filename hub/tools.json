@@ -4,7 +4,9 @@
     "tagline": "Practical AI workflows that save hours every week — zero hype, tested stacks.",
     "disclosure": "Affiliate Disclosure: Some links on this page are affiliate links. If you sign up through them, we may earn a small commission at zero extra cost to you. (#ad)",
     "youtubeUrl": "https://youtube.com/@YOUR-HANDLE",
-    "newsletterCta": "Copy Free 3-Workflow Prompt Pack"
+    "newsletterCta": "Copy Free 3-Workflow Prompt Pack",
+    "contactEmail": "YOUR-EMAIL@gmail.com",
+    "whatsappNumber": ""
   },
   "categories": ["All", "Productivity", "Video & Audio", "Career", "Writing", "E-Commerce"],
   "tools": [
@@ -75,6 +77,26 @@
       "isPlaceholder": true
     }
   ],
+  "services": [
+    {
+      "title": "Automated Shorts & Reels Engine",
+      "price": "₹9,999+",
+      "tag": "Fastest Launch",
+      "summary": "Custom vertical 9:16 video pipeline with scripts, neural voiceover, synced captions, thumbnails & reusable templates."
+    },
+    {
+      "title": "Live Landing Page & Link Hub",
+      "price": "₹7,999+",
+      "tag": "Zero Hosting Cost",
+      "summary": "Clean, mobile-ready resource hub or business landing page deployed with WhatsApp/email CTA and fast load times."
+    },
+    {
+      "title": "AI Workflow & Competitor Brief Setup",
+      "price": "₹14,999+",
+      "tag": "Done-For-You",
+      "summary": "Tailored content scoring, daily research packs, prompt playbooks & a simple control dashboard for your team."
+    }
+  ],
   "promptPack": [
     {
       "title": "1. Weekly Focus-Block Planner Prompt",
@@ -87,6 +109,10 @@
     {
       "title": "3. Tailored Job Outreach Email Prompt",
       "prompt": "Write a concise, human 90-word cold application message for the role of [ROLE] at [COMPANY] based on my background: [3 BULLETS]. Avoid clichés, highlight one concrete result, and end with a polite low-friction question."
+    },
+    {
+      "title": "4. Client AI Automation Audit Prompt (FO602 Style)",
+      "prompt": "Analyze this business: [BUSINESS TYPE & WEBSITE/DESCRIPTION]. Identify the 3 highest-ROI repetitive tasks that AI workflows can automate this month, estimate weekly hours saved for each, and draft a crisp 1-paragraph proposal."
     }
   ]
 }
