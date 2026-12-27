@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The StackPilot AI Starter Guide — SCALE Playbook &amp; 12 Prompts</title>
+  <style>
+    :root { --bg:#070b14; --card:#0f172a; --border:#23304d; --text:#f8fafc; --muted:#94a3b8; --cyan:#22d3ee; --emerald:#34d399; --indigo:#6366f1; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:860px; margin:0 auto; padding:32px 22px 64px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; font:inherit; font-weight:700; font-size:.88rem; padding:10px 18px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--text); text-decoration:none; cursor:pointer; }
+    .btn-primary { background:linear-gradient(135deg,var(--cyan),var(--indigo)); color:#04101c; border:none; }
+    .cover { background:linear-gradient(135deg,rgba(99,102,241,.22),rgba(34,211,238,.12)); border:1px solid rgba(34,211,238,.45); border-radius:20px; padding:40px 30px; margin-bottom:32px; }
+    .pill { display:inline-block; font-size:.75rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; padding:5px 11px; border-radius:999px; color:var(--emerald); background:rgba(52,211,153,.14); border:1px solid rgba(52,211,153,.35); margin-bottom:14px; }
+    h1 { font-size:clamp(1.9rem,4vw,2.6rem); line-height:1.15; margin-bottom:12px; }
+    h2 { font-size:1.35rem; color:var(--cyan); margin:28px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--border); }
+    h3 { font-size:1.05rem; margin:14px 0 6px; color:var(--text); }
+    p, li { color:#cbd5e1; font-size:.95rem; }
+    ul, ol { padding-left:20px; margin:8px 0 14px; }
+    li { margin-bottom:6px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:14px; page-break-inside:avoid; }
+    .prompt-box { background:#060912; border:1px solid var(--border); border-radius:10px; padding:12px 14px; font-size:.87rem; color:#e2e8f0; margin-top:6px; white-space:pre-wrap; }
+    .tool-link { color:var(--cyan); font-weight:700; text-decoration:none; }
+    table { width:100%; border-collapse:collapse; margin:12px 0; font-size:.9rem; }
+    th, td { border:1px solid var(--border); padding:9px 10px; text-align:left; }
+    th { background:rgba(34,211,238,.12); color:var(--text); }
+    .footer-note { margin-top:36px; padding-top:16px; border-top:1px solid var(--border); font-size:.82rem; color:var(--muted); text-align:center; }
+    @media print {
+      body { background:#ffffff; color:#0f172a; }
+      .topbar, .no-print { display:none !important; }
+      .cover, .card, .prompt-box { background:#ffffff !important; border:1px solid #cbd5e1 !important; color:#0f172a !important; }
+      p, li, .prompt-box { color:#1e293b !important; }
+      h2 { color:#0369a1 !important; }
+      th { background:#e0f2fe !important; color:#0f172a !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar no-print">
+      <a class="btn" href="index.html">← Back to StackPilot AI Hub</a>
+      <button class="btn btn-primary" onclick="window.print()">Download / Save as PDF</button>
+    </div>
+
+    <div class="cover">
+      <span class="pill">Free Playbook • 2026 Edition</span>
+      <h1>The StackPilot AI Starter Guide</h1>
+      <p>The 5-step <strong>SCALE Framework</strong>, <strong>6 tested AI workflows</strong>, and <strong>12 ready-to-paste prompts</strong> to save 5–10 hours every week—or launch your first automated side income.</p>
+    </div>
+
+    <h2>1. The 5-Step SCALE Blueprint</h2>
+    <table>
+      <thead><tr><th>Step</th><th>Action</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><strong>S — Setup</strong></td><td>Pick 1 core workflow + 1 clean AI tool stack</td><td>Zero scattered apps or paid bloat</td></tr>
+        <tr><td><strong>C — Creation</strong></td><td>Build repeatable prompts &amp; templates</td><td>Consistent output in minutes</td></tr>
+        <tr><td><strong>A — Automation</strong></td><td>Chain voiceover, captions &amp; scheduling</td><td>Work runs on a daily rhythm</td></tr>
+        <tr><td><strong>L — Launch</strong></td><td>Publish live hub + short-form video funnel</td><td>Organic discovery 24/7</td></tr>
+        <tr><td><strong>E — Earn</strong></td><td>Layer recurring affiliates + client setup services</td><td>Real cash before AdSense unlocks</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. The 6 Tested Workflows (With Live Links)</h2>
+    <div class="card">
+      <h3>1. Smart Calendar Defense — <a class="tool-link" href="index.html#reclaim">Reclaim.ai</a></h3>
+      <p>Connect your Google Calendar, set weekly deep-work hours, and let AI automatically reschedule tasks whenever unexpected calls arrive.</p>
+    </div>
+    <div class="card">
+      <h3>2. 1-Video-to-3-Shorts Repurposing — <a class="tool-link" href="index.html#vidsembly">Vidsembly</a></h3>
+      <p>Upload one long recording and turn it into vertical 9:16 Shorts/Reels with synced captions and hook-first pacing.</p>
+    </div>
+    <div class="card">
+      <h3>3. Automated Job Search — <a class="tool-link" href="index.html#loopcv">LoopCV</a></h3>
+      <p>Upload your resume once, filter target roles/locations, and automate tailored outreach while tracking replies.</p>
+    </div>
+    <div class="card">
+      <h3>4. Phone Photo to Studio Listing — <a class="tool-link" href="index.html#shootengine">ShootEngineAI</a></h3>
+      <p>Built for e-commerce sellers (Amazon, Flipkart, Meesho, Instagram) who want clean studio backgrounds without hiring photographers.</p>
+    </div>
+    <div class="card">
+      <h3>5. Studio Voiceovers Without a Mic — <a class="tool-link" href="index.html#murf">Murf.ai</a></h3>
+      <p>Convert video scripts into natural narration with crisp pacing to boost watch time on tutorials and explainers.</p>
+    </div>
+    <div class="card">
+      <h3>6. Brand-Voice Client Writing — <a class="tool-link" href="index.html#jasper">Jasper</a></h3>
+      <p>Create proposals, ad drafts, and email sequences that match your brand tone—then apply a 30-second human polish before sending.</p>
+    </div>
+
+    <h2>3. 12 Ready-to-Copy AI Prompts</h2>
+    <div class="card"><h3>#1 Weekly Focus-Block Planner</h3><div class="prompt-box">Act as my productivity assistant. Here are my top 5 tasks and fixed meetings for this week: [PASTE LIST]. Organize them into 90-minute focus blocks with breaks, putting the highest-impact work before noon.</div></div>
+    <div class="card"><h3>#2 1-Video-to-3-Shorts Extractor</h3><div class="prompt-box">Read this transcript: [PASTE]. Extract 3 sharp 40-second Short ideas. For each write: (1) a hook under 12 words, (2) 3 tight bullets, and (3) a one-line CTA.</div></div>
+    <div class="card"><h3>#3 High-CTR Hook Rewriter</h3><div class="prompt-box">Rewrite this video opening line into 5 scroll-stopping hooks under 14 words using curiosity, contrast, or concrete numbers. Avoid clickbait lies: [HOOK].</div></div>
+    <div class="card"><h3>#4 Tailored Job Cold Email</h3><div class="prompt-box">Write a crisp 90-word application message for [ROLE] at [COMPANY] using my 3 highlights: [BULLETS]. Sound human, skip clichés, and end with one low-friction question.</div></div>
+    <div class="card"><h3>#5 Resume Bullet Upgrader</h3><div class="prompt-box">Rewrite these resume bullets to highlight measurable outcomes using strong action verbs and zero fluff: [PASTE BULLETS].</div></div>
+    <div class="card"><h3>#6 Product Listing Description (E-Commerce)</h3><div class="prompt-box">Write a high-converting Amazon/Meesho listing for [PRODUCT]: 1 SEO title, 5 benefit-led bullet points, and 1 short objection-handling FAQ.</div></div>
+    <div class="card"><h3>#7 Client AI Automation Audit</h3><div class="prompt-box">Analyze this business: [TYPE/DESCRIPTION]. List 3 repetitive tasks AI can automate this month, estimated weekly hours saved, and a simple 7-day implementation offer.</div></div>
+    <div class="card"><h3>#8 1-Line WhatsApp Client Outreach</h3><div class="prompt-box">Write a polite, short WhatsApp message offering a free 30-second sample Reel to [BUSINESS NAME] in [NICHE]. No spammy hype, under 65 words.</div></div>
+    <div class="card"><h3>#9 Follow-Up Message (3 Days Later)</h3><div class="prompt-box">Write a warm 2-sentence follow-up message checking if [NAME] wants the free AI demo, giving them an easy guilt-free "no thanks" out.</div></div>
+    <div class="card"><h3>#10 Messy Meeting Notes Cleaner</h3><div class="prompt-box">Summarize these raw notes into: (1) 3 Key Decisions, (2) Action Items with Owner + Deadline, and (3) Open Questions: [PASTE NOTES].</div></div>
+    <div class="card"><h3>#11 30-Day Content Idea Matrix</h3><div class="prompt-box">Generate 30 search-intent YouTube Short ideas for [NICHE]: 10 problem-solution tutorials, 10 Tool A vs Tool B comparisons, and 10 common mistakes to avoid.</div></div>
+    <div class="card"><h3>#12 Quality &amp; Human-Touch Check</h3><div class="prompt-box">Critique this draft like a skeptical viewer. Point out 3 parts that sound robotic, repetitive, or vague, and suggest sharper, specific human phrasing: [PASTE DRAFT].</div></div>
+
+    <div class="card" style="text-align:center;margin-top:28px;">
+      <h3>Want This Built For Your Business in 7 Days?</h3>
+      <p style="margin:6px 0 12px;">Explore our live Done-For-You AI Setup packages (Reels engine, landing page &amp; custom workflow dashboards).</p>
+      <a class="btn btn-primary no-print" href="index.html#services">See Services &amp; Tools →</a>
+    </div>
+
+    <p class="footer-note">
+      Affiliate Disclosure: Some links in this guide are affiliate links. If you sign up through them, StackPilot AI may earn a small commission at zero extra cost to you. (#ad)<br/>
+      © StackPilot AI • https://ajit32.github.io/stackpilot-ai/
+    </p>
+  </div>
+</body>
+</html>
