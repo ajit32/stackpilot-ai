@@ -115,7 +115,7 @@ function renderServices() {
   const wa = (state.data.brand.whatsappNumber || "").replace(/\D/g, "");
   const email = (state.data.brand.contactEmail || "").trim();
   if (wa) {
-    ctaBtn.href = `https://wa.me/${wa}?text=${encodeURIComponent("Hi! I'd like a free 2-min demo of a StackPilot AI setup.")}`;
+    ctaBtn.href = `https://wa.me/${wa}?text=${encodeURIComponent("Hi! I'd like a free 2-min demo of a PilotNova AI setup.")}`;
     ctaBtn.target = "_blank";
     ctaBtn.rel = "noopener noreferrer";
     ctaBtn.textContent = "Book Free Demo on WhatsApp →";
