@@ -88,26 +88,6 @@
       "isPlaceholder": true
     }
   ],
-  "services": [
-    {
-      "title": "Automated Shorts & Reels Pipeline",
-      "price": "$299/mo • ₹9,999+",
-      "tag": "Worldwide",
-      "summary": "Custom vertical 9:16 workflow with scripts, voiceover, synced captions, thumbnails & reusable templates."
-    },
-    {
-      "title": "Clean Landing Page & Resource Hub",
-      "price": "$199 • ₹7,999+",
-      "tag": "Zero Hosting Cost",
-      "summary": "Mobile-ready link hub or business landing page deployed globally with fast load times and clear CTAs."
-    },
-    {
-      "title": "Custom AI Workflow Dashboard",
-      "price": "$499 • ₹14,999+",
-      "tag": "Done-For-You",
-      "summary": "Tailored content scoring, daily brief scripts, prompt playbooks & a simple local control desk."
-    }
-  ],
   "faq": [
     {
       "q": "Are these tools completely free?",

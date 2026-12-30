@@ -2,110 +2,115 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PilotNova AI — Curated AI Workflows &amp; Free Guides</title>
-  <meta name="description" content="Curated AI workflows, free-tier tools, and practical automation guides for creators and busy teams worldwide. Clear breakdowns, zero fake hype." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PilotNova AI: useful AI tools, explained simply</title>
+  <meta name="description" content="Free guides, ready-to-paste prompts and a short list of useful AI tools for students, job seekers, creators and small businesses. In English and Hindi." />
+  <meta name="theme-color" content="#0a1230" />
+  <link rel="icon" type="image/jpeg" href="assets/pilotnova-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-glow glow-a" aria-hidden="true"></div>
-  <div class="bg-glow glow-b" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#">
-        <img class="brand-avatar" src="assets/avatar.jpg" alt="PilotNova AI logo" onerror="this.style.display='none'" />
-        <span id="brand-name" class="brand-name">PilotNova AI</span>
+  <div class="sky">
+    <header class="site-header container">
+      <a class="brand" href="index.html">
+        <img src="assets/pilotnova-logo.jpg" alt="" width="44" height="44" />
+        <span id="brand-name">PilotNova AI</span>
       </a>
-      <nav class="header-actions">
-        <a class="btn btn-ghost" href="guide.html">Free PDF Guide</a>
-        <button id="open-prompts-btn" class="btn btn-ghost">Prompts</button>
-        <a id="youtube-link" class="btn btn-primary" href="guide.html">Get Starter Guide</a>
+      <nav aria-label="Main">
+        <a href="#guides">Free guides</a>
+        <a href="#tools">Tools</a>
+        <a href="#youtube">YouTube</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main class="container">
-    <section class="hero">
-      <span class="pill">Curated AI Workflows • Free-Tier Friendly</span>
-      <h1>Practical AI Tools That Cut Repetitive Work</h1>
-      <p id="brand-tagline" class="hero-sub">
-        Curated AI workflows, free-tier tools, and practical automation guides built for creators and busy teams worldwide.
-      </p>
-      <div class="hero-cta">
-        <a href="#tools" class="btn btn-primary btn-lg">Explore Curated Tools</a>
-        <a href="guide.html" class="btn btn-secondary btn-lg">Download Free PDF Guide</a>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Useful AI tools, explained simply</h1>
+        <p id="brand-tagline" class="lead">Curated AI workflows, free-tier tools, and practical automation guides built for creators and busy teams worldwide.</p>
+        <div class="actions">
+          <a id="youtube-link" class="btn btn-star" href="guide.html">Get Starter Guide</a>
+          <a class="btn btn-line" href="#tools">See the tools</a>
+        </div>
       </div>
-      <div class="stats-row">
-        <div class="stat">
-          <strong>6 Core Tools</strong>
-          <span>Direct official product links</span>
-        </div>
-        <div class="stat">
-          <strong>12 Prompts</strong>
-          <span>Free inside Starter Guide</span>
-        </div>
-        <div class="stat">
-          <strong>Transparent</strong>
-          <span>Clear affiliate disclosure</span>
-        </div>
+      <svg class="flight" viewBox="0 0 560 400" aria-hidden="true" focusable="false">
+        <path class="trail" d="M8 372C96 384 170 352 214 284" />
+        <g transform="translate(96 -44) scale(.72)">
+          <polygon points="150,440 528,301 300,500" fill="#e9eeff" />
+          <polygon points="300,500 528,301 396,544 330,640" fill="#2a5ce8" />
+          <polygon points="372,528 528,301 480,600" fill="#6f4bff" />
+          <path d="M560 95Q575 225 704 240Q575 255 560 385Q545 255 416 240Q545 225 560 95Z" fill="#ffc63d" />
+        </g>
+      </svg>
+    </section>
+  </div>
+
+  <main id="main">
+    <section id="guides" class="container block">
+      <h2>Free guides</h2>
+      <p class="intro">Pick the one that matches what you want to do. All of them are free, and none asks for your email.</p>
+      <div class="guides">
+        <a class="guide-main" href="guide.html">
+          <h3>The PilotNova AI Starter Guide</h3>
+          <p>Six practical workflows and 12 prompts you can paste into ChatGPT, Claude or Gemini. Read it online or save it as a PDF.</p>
+          <span class="fake-btn">Open the guide</span>
+        </a>
+        <ul class="guide-list">
+          <li><a href="study-prompts.pdf"><strong>Studying for an exam</strong><span>AI Study Guide for Students, PDF</span></a></li>
+          <li><a href="voiceover-guide.html"><strong>Making videos</strong><span>AI Voiceover Guide, in Hindi</span></a></li>
+          <li><a href="blog/elevenlabs-free-plan-hindi.html" lang="hi"><strong>YouTube पर AI आवाज़</strong><span>ElevenLabs free plan के नियम, हिंदी में</span></a></li>
+          <li><button id="open-prompts-btn" type="button"><strong>Just need a prompt</strong><span>Four quick prompts to copy</span></button></li>
+        </ul>
       </div>
     </section>
 
-    <section id="tools" class="tools-section">
-      <div class="controls-bar">
-        <div id="category-tabs" class="tabs" role="tablist" aria-label="Tool categories"></div>
-        <div class="search-wrap">
-          <input id="search-input" type="search" placeholder="Search tools, tasks, or categories..." aria-label="Search AI tools" />
+    <section id="tools" class="tools">
+      <div class="container block">
+        <h2>Tools worth trying</h2>
+        <p class="intro">A short list, with what each one does and who it suits. Where a link is an ad, it says so.</p>
+        <div class="controls">
+          <div id="category-tabs" class="tabs" role="tablist" aria-label="Tool categories"></div>
+          <input id="search-input" type="search" placeholder="Search tools" aria-label="Search tools" />
         </div>
-      </div>
-
-      <div id="tools-grid" class="tools-grid" aria-live="polite"></div>
-      <p id="empty-state" class="empty-state hidden">No matching tools found. Try another keyword or clear the filter.</p>
-    </section>
-
-    <section id="services" class="services-section">
-      <div class="section-head">
-        <span class="pill pill-emerald">Done-For-You AI Setups</span>
-        <h2>Want Us to Build Your AI Workflow?</h2>
-        <p class="hero-sub" style="margin-bottom:0;">Skip setup headaches. We deliver clean automated video pipelines, landing pages, and workflow dashboards in 5–7 days.</p>
-      </div>
-      <div id="services-grid" class="tools-grid"></div>
-      <div class="services-cta">
-        <a id="service-contact-btn" class="btn btn-primary btn-lg" href="guide.html">See Starter Guide &amp; Prompts →</a>
+        <div id="tools-grid" class="tools-grid" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state hidden">No tool matches that. Try another word or choose All.</p>
       </div>
     </section>
 
-    <section id="faq" class="services-section" style="padding-top:10px;">
-      <div class="section-head">
-        <span class="pill">Transparency &amp; FAQ</span>
-        <h2>No Fake Promises. Clear Answers.</h2>
-      </div>
-      <div id="faq-grid" class="tools-grid"></div>
-    </section>
-
-    <section class="episode-banner">
+    <section id="youtube" class="container block channel">
+      <a class="channel-pic" href="https://www.youtube.com/channel/UCVijwQZZ3khSoxUpjfvaxtA" target="_blank" rel="noopener noreferrer">
+        <img src="assets/pilotnova-banner.jpg" alt="PilotNova AI channel on YouTube" width="2560" height="1440" loading="lazy" />
+      </a>
       <div>
-        <span class="pill pill-emerald">Free Playbook</span>
-        <h2>The PilotNova AI Starter Guide (12 Prompts)</h2>
-        <p>Print or save our clean PDF guide covering the 5-step <strong>SCALE blueprint</strong>, <strong>6 practical workflows</strong>, and <strong>12 ready-to-paste prompts</strong>.</p>
+        <h2>Short videos on YouTube</h2>
+        <p>One tool or one trick at a time, in Hindi or English, with the limits of the free plan said out loud. The narration in our videos is AI-generated.</p>
+        <ul class="videos">
+          <li><a href="https://youtu.be/r-qVWm-JygM" target="_blank" rel="noopener noreferrer">Turn your notes PDF into a quiz, free</a></li>
+          <li><a href="https://youtu.be/07K6KxxLNyY" target="_blank" rel="noopener noreferrer">Study with ChatGPT and understand the answer</a></li>
+        </ul>
+        <a class="btn btn-blue" href="https://www.youtube.com/channel/UCVijwQZZ3khSoxUpjfvaxtA" target="_blank" rel="noopener noreferrer">Open the YouTube channel</a>
       </div>
-      <a class="btn btn-primary btn-lg" href="guide.html">Open PDF Guide →</a>
-      <a class="btn btn-secondary btn-lg" href="study-prompts.pdf">AI Study Guide for Students (PDF) →</a>
-      <a class="btn btn-secondary btn-lg" href="voiceover-guide.html">AI Voiceover Guide (Hindi) →</a>
-      <a class="btn btn-secondary btn-lg" href="blog/elevenlabs-free-plan-hindi.html">Blog: ElevenLabs free plan के नियम →</a>
+    </section>
+
+    <section id="faq" class="container block">
+      <h2>Questions people ask</h2>
+      <div id="faq-grid" class="faq-grid"></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p id="affiliate-disclosure" class="disclosure">
-        Affiliate Disclosure: Some links on this page may earn us a small commission at no extra cost to you. (#ad)
-      </p>
-      <p class="copyright">&copy; <span id="year"></span> <span id="footer-brand">PilotNova AI</span>. Honest guides for creators &amp; builders worldwide. <a href="privacy.html" style="color:inherit">Privacy Policy</a></p>
+    <div class="container">
+      <p id="affiliate-disclosure">Affiliate Disclosure: Links marked "Ad · Affiliate link" may earn us a commission at no extra cost to you if you buy a paid plan. (#ad)</p>
+      <p>&copy; <span id="year"></span> <span id="footer-brand">PilotNova AI</span></p>
+      <nav aria-label="Footer">
+        <a href="guide.html">Starter guide</a>
+        <a href="https://www.youtube.com/channel/UCVijwQZZ3khSoxUpjfvaxtA" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
     </div>
   </footer>
 
@@ -113,19 +118,28 @@
     <div class="modal-backdrop" id="modal-backdrop"></div>
     <div class="modal-panel">
       <div class="modal-header">
-        <div>
-          <span class="pill pill-emerald">Free Bonus</span>
-          <h3 id="modal-title">Quick AI Prompt Pack</h3>
-        </div>
-        <button id="close-modal-btn" class="icon-btn" aria-label="Close modal">&times;</button>
+        <h2 id="modal-title">Quick prompts</h2>
+        <button id="close-modal-btn" class="icon-btn" type="button" aria-label="Close">&times;</button>
       </div>
-      <p class="modal-sub">Copy any prompt below directly into ChatGPT, Claude, or Gemini.</p>
+      <p>Copy one and paste it into ChatGPT, Claude or Gemini. Replace the words in [BRACKETS].</p>
       <div id="prompts-list" class="prompts-list"></div>
     </div>
   </div>
 
-  <div id="toast" class="toast hidden" role="status">Copied to clipboard!</div>
+  <div id="toast" class="toast hidden" role="status">Prompt copied!</div>
 
+  <script>
+    // The tool list arrives after the page, so links like index.html#reclaim need a second look.
+    (function () {
+      var grid = document.getElementById("tools-grid"), id = location.hash.slice(1);
+      if (!id || document.getElementById(id)) return;
+      var watch = new MutationObserver(function () {
+        var tool = document.getElementById(id);
+        if (tool) { watch.disconnect(); tool.scrollIntoView(); }
+      });
+      watch.observe(grid, { childList: true });
+    })();
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
