@@ -25,6 +25,7 @@
         <a href="#guides">Free guides</a>
         <a href="#tools">Tools</a>
         <a href="#youtube">YouTube</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
@@ -100,6 +101,21 @@
       <h2>Questions people ask</h2>
       <div id="faq-grid" class="faq-grid"></div>
     </section>
+
+    <section id="contact" class="tools">
+      <div class="container block">
+        <h2>Write to us</h2>
+        <p class="intro">Ask about a tool or a guide, or tell us which video you want next.</p>
+        <form id="lead-form" class="lead-form">
+          <label>Your name<input name="firstname" type="text" autocomplete="given-name" required /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+          <label>Your message<textarea name="message" rows="4" required></textarea></label>
+          <p class="form-note">We use your details only to reply to you. They are stored in HubSpot. See the <a href="privacy.html">privacy policy</a>.</p>
+          <button class="btn btn-blue" type="submit">Send message</button>
+          <p id="lead-status" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -140,6 +156,13 @@
       watch.observe(grid, { childList: true });
     })();
   </script>
+  <div id="cookie-banner" class="cookie-banner hidden" role="region" aria-label="Cookies">
+    <p>May we use HubSpot cookies to see which pages people visit? <a href="privacy.html">Details</a></p>
+    <div><button class="btn btn-secondary" type="button" data-consent="no">No</button>
+    <button class="btn btn-secondary" type="button" data-consent="yes">Allow</button></div>
+  </div>
+
   <script src="app.js"></script>
+  <script src="hubspot.js"></script>
 </body>
 </html>
