@@ -37,7 +37,14 @@ const QUEUE = [
 const hubBase = "https://ajit32.github.io/stackpilot-ai/";
 const dayInput = Number(process.env.DAY_NUMBER || 0);
 const now = new Date();
-const startIdx = dayInput >= 1 ? (dayInput - 1) % QUEUE.length : (now.getUTCDate() - 1) % QUEUE.length;
+// Day 1 of the queue is 1 Jan 2027 (UTC). Each later day moves one step and
+// wraps after the last day, so the count never resets at a month's end.
+const QUEUE_START_UTC = Date.UTC(2027, 0, 1);
+const DAY_MS = 24 * 60 * 60 * 1000;
+const todayUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+const daysSinceStart = Math.floor((todayUTC - QUEUE_START_UTC) / DAY_MS);
+const autoIdx = ((daysSinceStart % QUEUE.length) + QUEUE.length) % QUEUE.length;
+const startIdx = dayInput >= 1 ? (dayInput - 1) % QUEUE.length : autoIdx;
 const item = QUEUE[startIdx];
 
 const outDir = path.join(process.cwd(), "daily_output");
